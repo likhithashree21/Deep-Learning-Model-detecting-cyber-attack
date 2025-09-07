@@ -103,3 +103,6 @@ This system demonstrates:
 - Data analysis and visualization
 
 **Your project is complete and ready to impress! 🎓**
+## 🖼️ User Interface Preview
+
+![UI Screenshot](https://raw.githubusercontent.com/likhithashree21/Deep-Learning-Model-detecting-cyber-attack/refs/heads/main/Cyber-Attack-Detection-System-Home-09-07-2025_10_13_PM.png)
